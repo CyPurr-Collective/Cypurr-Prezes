@@ -37,6 +37,7 @@ Updated as of 08/2025
 Other Apps
  * [Authy](https://authy.com/) / [Yubikey](https://www.yubico.com) — Both make two-factor authentication easier and more secure than SMS-texting codes
  * [Opt-out of Data Brokers](https://www.the-parallax.com/2016/04/07/how-to-clean-up-or-delete-data-brokers-profiles-of-you/) (Even longer list is available [here](https://www.stopdatamining.me/opt-out-list/) – Request data brokers scrub your entries from their records
+ * [F*ck Data Brokers](https://databrokers.dev/) — Free, MIT-licensed local Python tool that prepares removal requests through your own mailbox. It does not search broker sites or prove deletion; review recipients and fields, then verify outcomes. The site also offers an optional paid managed service. ([source](https://github.com/gary23w/f-ck_data_brokers))
  * [Tor Browser Bundle](https://www.torproject.org/projects/torbrowser.html.en) — Prevents any one from tracing this browser's website visits (if you're careful)
  * [Tails OS](https://tails.boum.org/) — Operating system that only operates in RAM and connects to the Internet through the Tor network
  * [Onion Share](https://onionshare.org/) — File sharing over the Tor Network
